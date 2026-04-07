@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driving School Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/5fdb3ca919.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo2.png" alt=""></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa-solid fa-rectangle-xmark" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li> 
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <i class="fa-solid fa-bars" onclick="showMenu()"></i>
+        </nav>
+    <h1>Our Services</h1>
+    </section>
+<!-- ------------services content-------- -->
+
+<section class="services">
+    <h1>Services we Offer</h1>
+    <p>We offer comprehensive driving lessons designed to build your confidence, safety, and real-road skills.</p>
+    <div class="row">
+        <div class="services-col">
+            <h3>Car Driving Lessons</h3>
+            <p>Step-by-step training to help you drive safely and confidently in real traffic conditions.</p>
+        </div>
+        <div class="services-col">
+            <h3>Bike Lessons</h3>
+            <p>Develop balance, control, and road awareness for safe and smooth riding.</p>
+        </div>
+        <div class="services-col">
+            <h3>Female Instructor Option</h3>
+            <p>Learn comfortably with trained female instructors in a safe and supportive environment.</p>
+        </div>
+        <div class="services-col">
+            <h3>Driving Test Preparation</h3>
+            <p>Practice with mock tests and expert tips to pass your driving test on the first attempt.</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- ----------Why Choose Us--------- -->
+
+<section class = "choice">
+    <h1>Why Choose Us</h1>
+    
+    <div class="row">
+        <div class="choice-col">
+            <i class="fa-solid fa-chalkboard-user"></i>
+            <p>Experienced instructors</p>
+        </div>
+        <div class="choice-col">
+            <i class="fa-solid fa-tag"></i>
+            <p>Affordable pricing</p>
+        </div>
+        <div class="choice-col">
+            <i class="fa-solid fa-clock"></i>
+            <p>Flexible timings</p>
+        </div>
+        <div class="choice-col">
+            <i class="fa-solid fa-circle-check"></i>
+            <p>High success rate</p>
+        </div>
+    </div>
+
+</section>
+ 
+
+<!-- --------Footer------- -->
+
+<section class="footer">
+    <h4>About Us</h4>
+    <p>We are a professional driving school dedicated to helping learners become confident <br> 
+    and safe drivers through expert training and practical lessons.</p>
+
+<div class="icons">
+    <i class="fa-brands fa-facebook"></i>
+    <i class="fa-brands fa-instagram"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-linkedin"></i>
+</div>
+<p>Made with <i class="fa-solid fa-heart"></i> by Fatima Tufail</p>
+
+</section>
+
+
+    <!---------Javascript for toggle ----------->
+
+<script>
+
+    var navLinks = document.getElementById("navLinks")
+    function showMenu(){
+        navLinks.style.right = "0";
+    }
+    function hideMenu(){
+        navLinks.style.right = "-200px";
+    }
+
+</script>
+
+</body>
+</html>
